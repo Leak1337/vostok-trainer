@@ -2,17 +2,6 @@
 
 [Download the latest VostokTrainer.vmz](https://github.com/Leak1337/vostok-trainer/releases/latest/download/VostokTrainer.vmz) · [Deutsche Anleitung](./README.de.md)
 
-<details>
-<summary>Download counts</summary>
-
-GitHub counts downloads per release asset.
-
-~~~sh
-gh api --paginate repos/Leak1337/vostok-trainer/releases --jq '.[] | .tag_name as $tag | .assets[] | [$tag, .name, .download_count] | @tsv'
-~~~
-
-</details>
-
 An in-game trainer for single-player **Road to Vostok 0.2.3.1** using Metro Mod Loader 3.5.x.
 
 Press **F6** to open the trainer. The game pauses while the menu is open. Press **F6** or **Esc** to close it. ESP and gameplay features start switched off. The trainer saves your display settings, search, and watchlist automatically.
