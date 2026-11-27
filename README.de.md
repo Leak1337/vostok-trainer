@@ -90,3 +90,7 @@ Aktiviere **Trainer-Hotkeys aktivieren** unter **Spieler**, um diese Tasten im l
 ## Aus dem Quellcode bauen
 
 Packe `mod.txt` und den Ordner `VostokTrainer` zusammen in ein ZIP-Archiv. `mod.txt` muss auf der obersten Ebene des Archivs liegen. Verwende Schrägstriche für die Pfade im ZIP und benenne das Archiv in `VostokTrainer.vmz` um.
+
+## Namensnennung
+
+Wenn du Code von Leak1337 aus diesem Repository mit Erlaubnis weiterverwendest, nenne bitte [Leak1337](https://github.com/Leak1337) ([vostok-trainer](https://github.com/Leak1337/vostok-trainer)) in deiner Dokumentation.
