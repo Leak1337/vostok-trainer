@@ -95,4 +95,4 @@ Packe `mod.txt` und den Ordner `VostokTrainer` zusammen in ein ZIP-Archiv. `mod.
 
 **Original-Repository:** [Leak1337/vostok-trainer](https://github.com/Leak1337/vostok-trainer).
 
-Der eigene Projektcode steht unter der [Apache License 2.0](LICENSE). Wenn du den Code oder eine bearbeitete Fassung weitergibst, lege den Lizenztext bei und behalte den zutreffenden Herkunftshinweis aus [NOTICE](NOTICE) gemäß Abschnitt 4 bei. Für separat lizenziertes Material gelten dessen eigene Bedingungen.
+Der eigene, nicht separat gekennzeichnete Projektcode auf diesem Stand steht unter [GPL-3.0-only](LICENSE). Bei Weitergabe gelten die Quellcodepflichten der GPL. Gemäß § 7(b) muss der Herkunftshinweis mit dem Link zum Original-Repository aus [NOTICE](NOTICE) bei übernommenem geschütztem Code erhalten bleiben, auch in Ausschnitten. Die reine private Nutzung löst keine Pflicht zur Offenlegung aus. Für bereits unter [Apache 2.0](LICENSE-APACHE-2.0) bereitgestellte Fassungen bleiben die damaligen Rechte bestehen. Fremdmaterial und ausdrücklich anders lizenzierte Dateien behalten ihre eigenen Bedingungen. Das Spiel und seine Dateien werden dadurch nicht lizenziert.
