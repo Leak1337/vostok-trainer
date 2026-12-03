@@ -93,4 +93,6 @@ Zip `mod.txt` and the `VostokTrainer` directory together. Keep `mod.txt` at the 
 
 ## License and attribution
 
-Code authored by Leak1337 in this repository is available under the [Apache License 2.0](LICENSE). When redistributing the code or a derivative, include a copy of the license and preserve the applicable origin notice from [NOTICE](NOTICE) as required by section 4. Separately licensed material remains subject to its own terms.
+**Original project:** [Leak1337/vostok-trainer](https://github.com/Leak1337/vostok-trainer).
+
+The original project code is licensed under the [Apache License 2.0](LICENSE). When redistributing the code or a derivative, include the license and retain the applicable attribution in [NOTICE](NOTICE), which links to the original repository, as required by section 4. Separately licensed material remains subject to its own terms.

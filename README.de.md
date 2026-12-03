@@ -91,6 +91,8 @@ Aktiviere **Trainer-Hotkeys aktivieren** unter **Spieler**, um diese Tasten im l
 
 Packe `mod.txt` und den Ordner `VostokTrainer` zusammen in ein ZIP-Archiv. `mod.txt` muss auf der obersten Ebene des Archivs liegen. Verwende Schrägstriche für die Pfade im ZIP und benenne das Archiv in `VostokTrainer.vmz` um.
 
-## Lizenz und Namensnennung
+## Lizenz und Herkunft
 
-Der in diesem Repository von Leak1337 geschriebene Code steht unter der [Apache License 2.0](LICENSE). Wenn du den Code oder eine bearbeitete Fassung weitergibst, lege den Lizenztext bei und übernimm den zutreffenden Herkunftshinweis aus [NOTICE](NOTICE) gemäß Abschnitt 4. Für separat lizenziertes Material gelten dessen eigene Bedingungen.
+**Original-Repository:** [Leak1337/vostok-trainer](https://github.com/Leak1337/vostok-trainer).
+
+Der eigene Projektcode steht unter der [Apache License 2.0](LICENSE). Wenn du den Code oder eine bearbeitete Fassung weitergibst, lege den Lizenztext bei und behalte den zutreffenden Herkunftshinweis aus [NOTICE](NOTICE) gemäß Abschnitt 4 bei. Für separat lizenziertes Material gelten dessen eigene Bedingungen.
